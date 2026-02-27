@@ -1,0 +1,22 @@
+{
+    "name": "todo-api-loop",
+    "description": "Build a simple todo API from PRD",
+    "prd": "../prd/todo-prd.md",
+  
+    "steps": [
+      {
+        "name": "architecture",
+        "task": "Design project structure and files needed for the Todo API."
+      },
+      {
+        "name": "implementation",
+        "task": "Implement the Todo API according to the PRD."
+      },
+      {
+        "name": "verification",
+        "task": "Verify that the API matches the PRD requirements."
+      }
+    ],
+  
+    "loops": 3
+  }
